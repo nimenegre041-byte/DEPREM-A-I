@@ -1,0 +1,28 @@
+---
+description: "Deprem Ağı performance"
+alwaysApply: false
+---
+# Performans ve hız
+
+Öncelik (ii). Güvenliği zayıflatan hız kısayolu kabul edilmez. Ölçülmemiş sayı başarı diye yazılmaz.
+
+## Ölç, sonra değiştir
+
+- Önce ölç, sonra optimize et. Açılış, p95 gecikme, RAM ve pil ölçümleri kaydedilir.
+- Çalışan arayüz veya API yoksa ölçüm yapılmaz. Hedef bütçe `docs/faz-01/butce.json` içindedir ve ölçüm sonucu değildir.
+- Karşılaştırma aynı cihaz, aynı senaryo ve aynı sürümle tekrarlanır.
+
+## Bütçe
+
+- SOS ekranı açılış p95 en fazla 800 ms.
+- Yerel okuma p95 en fazla 50 ms.
+- Ana UI iş parçacığında tek iş en fazla 8 ms. Ağ, şifre çözme ve disk bu iş parçacığında bekletilmez.
+- Giden kuyruk en fazla 128, gelen kuyruk en fazla 256. Taşan iş düşürülür ve kullanıcıya durumu gösterilir.
+- Tarama boşta 30 saniye, hareket varken 2 saniye. Boşta dakikada en fazla 5 tarama.
+- Bellek tavanı 180 MB. Arka planda pil bütçesi saatte yüzde 2.
+
+## Kabul
+
+- Yeni tarama, animasyon veya senkron işi bütçe satırına bağlanır.
+- Kuyruk sınırı olmayan sonsuz yeniden deneme yazılmaz.
+- Düşük donanımda ölçülmeden "hızlı" denmez.

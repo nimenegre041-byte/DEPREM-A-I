@@ -1,0 +1,27 @@
+---
+description: "Deprem Ağı ux"
+alwaysApply: false
+---
+# Kullanıcı Deneyimi (UX)
+
+Öncelik (iii). Güvenlik ve ölçülmüş performans korunur. Arayüz acil durumda, tek elle ve bağlantısız kullanılabilir.
+
+## Acil iş
+
+- SOS çevrimdışı erişilebilir olsun. Ağ yokken birincil eylemler yerel kuyruğa yazılır.
+- Teslim durumunu açık göster: bekliyor, iletildi, iletilemedi, bilinmiyor. Teslim garantisi verme.
+- Kesin enkaz tespiti yapma. Sensör sonucu risk göstergesidir; kesinlik ifadesi kullanılmaz.
+- İptal ve geri alma, gönderim kadar görünür olur.
+
+## Erişilebilirlik
+
+- Büyük dokunma hedefleri kullan. Birincil eylem en az 48 dp, çevresinde boşluk olur.
+- Ekran okuyucu her eylem, durum ve hata için ad ve sonuç okur.
+- Renk dışı durum göstergeleri kullan. Yalnızca renkle ayrılmış başarı, tehlike veya teslim yoktur.
+- Hata, ne olduğu ve bir sonraki adımı söyler. Boş ekran, neden boş olduğunu söyler.
+
+## Kabul
+
+- Her yeni akışta çevrimdışı hali, teslim metni ve iptal yolu yazılır.
+- Kritik metin kısa cümledir. Uyarı, yasal sonuç taşıyorsa abartısız yazılır.
+- Fiziksel cihaz yerine yalnızca simülasyon geçtiyse bu açıkça yazılır.

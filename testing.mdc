@@ -1,0 +1,6 @@
+---
+description: "Deprem Ağı testing"
+alwaysApply: false
+---
+# testing
+Testleri gerçekten çalıştır. Başarısız veya ortam nedeniyle çalıştırılamayan testleri raporla. Fiziksel cihaz testi yerine simülasyonu başarılı sayma.

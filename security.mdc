@@ -1,0 +1,33 @@
+---
+description: "Deprem Ağı security"
+alwaysApply: false
+---
+# Güvenlik
+
+Öncelik (i). Performans, UX veya görsel tercihler bu kuralların önüne geçmez. Aktif faz güvenlik maddesini atlayamaz.
+
+## Taşıma ve kripto
+
+- Çevrimiçi kanal TLS 1.3 kullanır. Sertifika doğrulaması kapatılmaz.
+- Şifreleme, anahtar türetme ve parola özeti için denetlenmiş kütüphane kullanılır. Özel kripto yazılmaz.
+- Parola Argon2id ile özetlenir. Düz metin parola, oturum jetonu ve özel anahtar saklanmaz.
+- Anahtarlar platformun güvenli deposunda durur. Repoya anahtar, sertifika veya `.env` konmaz.
+
+## Yetki ve girdi
+
+- En az yetki. Rol ve nesne kontrolü sunucuda yapılır; arayüzdeki gizleme yetki sayılmaz.
+- Her girdi için uzunluk, tür ve aralık doğrulanır. Güvenilmeyen SQL, yol ve kabuk metni birleştirilmez.
+- Tekrar saldırısına karşı tek kullanımlık nonce ve sınırlı kabul penceresi kullanılır.
+- Konum, mesaj ve aile bağı yalnızca yetkili alıcıya gider.
+
+## Kayıt ve sırlar
+
+- Gizli veriyi loglama. Konum, mesaj içeriği, parola, jeton ve anahtar loga yazılmaz.
+- Hata metni kullanıcıya durum verir; iç yığın ve sır sızdırmaz.
+- Testte gerçek kişisel veri kullanılmaz.
+
+## Kabul
+
+- Tehdit notu, yetki kararı ve sır taraması faz çıktısına yazılır.
+- Bağımlılık `versions.lock.json` içindeki kilitli sürümdedir. Kilitlenmemiş paket kurulmaz.
+- Başarısız güvenlik testi geçti diye işaretlenmez.

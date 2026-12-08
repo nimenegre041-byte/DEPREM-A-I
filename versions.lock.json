@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-08",
+  "local_python": "3.14.10",
+  "local_node": "26.13.0",
+  "local_git": "2.56.1.windows.2",
+  "policy": "8 Aralık 2026 tarihinde kararlı sürüm sayfası görülen yamalar kilitlidir. Rc kurulmaz. PostgreSQL 17.12 ve Redis 7.4.12 ana sürüm atlanmadan alınan güvenlik yamalarıdır. Node.js 24.23.0 panel kilididir; bu makinedeki Node 26.13.0 proje sürümü değildir. protobuf 7.36.2 son görülen kararlı sürümdür.",
+  "pins": [
+    {
+      "name": "Flutter",
+      "version": "3.50.2",
+      "status": "kilitli",
+      "source": "https://flutterreleases.com/release/3.50.2/"
+    },
+    {
+      "name": "Dart",
+      "version": "3.14.2",
+      "status": "kilitli",
+      "source": "https://flutterreleases.com/release/3.50.2/"
+    },
+    {
+      "name": "Python",
+      "version": "3.14.10",
+      "status": "kilitli",
+      "source": "https://www.python.org/doc/versions/"
+    },
+    {
+      "name": "FastAPI",
+      "version": "0.165.2",
+      "status": "kilitli",
+      "source": "https://fastapi.tiangolo.com/release-notes/"
+    },
+    {
+      "name": "PostgreSQL",
+      "version": "17.12",
+      "status": "kilitli",
+      "source": "https://www.postgresql.org/docs/release/17.12/"
+    },
+    {
+      "name": "PostGIS",
+      "version": "3.7.0",
+      "status": "kilitli",
+      "source": "https://postgis.net/docs/en/release_notes.html"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.23.0",
+      "status": "kilitli",
+      "source": "https://nodejs.org/en/blog/release/v24.23.0"
+    },
+    {
+      "name": "Locust",
+      "version": "2.48.0",
+      "status": "kilitli",
+      "source": "https://github.com/locustio/locust/releases/tag/2.48.0"
+    },
+    {
+      "name": "SQLite",
+      "version": "3.55.0",
+      "status": "kilitli",
+      "source": "https://www.sqlite.org/releaselog/3_55_0.html"
+    },
+    {
+      "name": "SQLCipher",
+      "version": "4.21.0",
+      "status": "kilitli",
+      "source": "https://github.com/sqlcipher/sqlcipher/releases/tag/v4.21.0"
+    },
+    {
+      "name": "Redis",
+      "version": "7.4.12",
+      "status": "kilitli",
+      "source": "https://github.com/redis/redis/blob/7.4/00-RELEASENOTES"
+    },
+    {
+      "name": "Next.js",
+      "version": "16.5.0",
+      "status": "kilitli",
+      "source": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+    },
+    {
+      "name": "TypeScript",
+      "version": "7.0.2",
+      "status": "kilitli",
+      "source": "https://github.com/microsoft/TypeScript/releases/tag/v7.0.2"
+    },
+    {
+      "name": "Tailwind CSS",
+      "version": "4.3.5",
+      "status": "kilitli",
+      "source": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5"
+    },
+    {
+      "name": "Docker",
+      "version": "29.10.1",
+      "status": "kilitli",
+      "source": "https://docs.docker.com/engine/release-notes/29/"
+    },
+    {
+      "name": "Git",
+      "version": "2.56.1.windows.2",
+      "status": "kilitli",
+      "source": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe"
+    },
+    {
+      "name": "Pytest",
+      "version": "9.2.0",
+      "status": "kilitli",
+      "source": "https://pypi.org/project/pytest/"
+    },
+    {
+      "name": "OWASP ZAP",
+      "version": "2.17.1",
+      "status": "kilitli",
+      "source": "https://www.zaproxy.org/blog/2026-12-07-zap-updates-november-2026/"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "status": "kilitli",
+      "source": "https://pypi.org/project/protobuf/"
+    },
+    {
+      "name": "MapLibre GL JS",
+      "version": "6.21.0",
+      "status": "kilitli",
+      "source": "https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.21.0"
+    },
+    {
+      "name": "maplibre_gl",
+      "version": "0.28.1",
+      "status": "kilitli",
+      "source": "https://pub.dev/packages/maplibre_gl"
+    },
+    {
+      "name": "BLE",
+      "version": "4.2+",
+      "status": "taban",
+      "source": "https://www.bluetooth.com/specifications/specs/"
+    },
+    {
+      "name": "Android minSdk",
+      "version": "24",
+      "status": "taban",
+      "source": "https://pub.dev/packages/maplibre_gl"
+    },
+    {
+      "name": "iOS",
+      "version": "15.5",
+      "status": "taban",
+      "source": "https://pub.dev/packages/maplibre_gl"
+    },
+    {
+      "name": "JDK",
+      "version": "21",
+      "status": "taban",
+      "source": "https://pub.dev/packages/maplibre_gl"
+    }
+  ]
+}

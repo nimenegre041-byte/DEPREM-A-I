@@ -1,0 +1,27 @@
+---
+description: "Deprem Ağı frontend"
+alwaysApply: false
+---
+# Front-End Tasarım Kalitesi
+
+Öncelik (iv). Görünüm, güvenlik, hız ve UX kurallarını değiştirmez. Aynı bilgi her yüzeyde aynı bileşenle gösterilir.
+
+## Tutarlılık
+
+- Tutarlı tasarım tokenları kullan: renk, yazı, boşluk, yarıçap ve yükseklik tek kaynaktan gelir.
+- Responsive düzen kullan. Dar telefon, geniş telefon ve panel aynı hiyerarşiyi korur; yatay kaydırma ile içerik gizlenmez.
+- Açık ve koyu tema aynı tokenlardan türer. Tema geçişi durumu veya metni düşürmez.
+- Hata ve boş durumları her liste ve formda vardır. Yalnızca mutlu yol tasarlanmaz.
+
+## Okunabilirlik
+
+- Kontrastı WCAG AA hedefiyle kontrol et. Gövde metni ve durum metni hedefi karşılamadan tamamlandı sayılmaz.
+- Yazı tek satırda kesilerek anlam kaybetmez. SOS ve teslim metni ikonun alternatifi değil, asıl içeriktir.
+- Hareket zorunlu değildir. Azaltılmış hareket tercihinde nabız ve kaydırma animasyonu kapanır.
+- Harita, listenin yerine geçmez. Harita yüklenmezse aynı yerler liste olarak kalır.
+
+## Kabul
+
+- Yeni ekran token, tema, boş durum, hata durumu ve kontrast notu olmadan kapanmaz.
+- Sabit piksel genişliği ile taşan düzen birleşmez.
+- Ekran görüntüsü davranış kanıtı sayılmaz; akış ve durumlar denenir.

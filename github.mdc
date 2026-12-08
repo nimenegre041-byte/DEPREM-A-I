@@ -1,0 +1,21 @@
+---
+description: "Deprem Ağı github"
+alwaysApply: false
+---
+# github
+
+Geliştirme faz faz, Git üzerinden ilerler. Her fazın kendi commit'i vardır. Uzak depo GitHub'dır.
+
+## Akış
+
+- Yalnızca aktif fazın dosyaları değişir. `git diff` ve staged dosyaları incele.
+- Gizli bilgileri ekleme. `.env`, anahtar, sertifika, veritabanı ve gerçek kişisel veri commit edilmez.
+- Her faz için ayrı commit hazırla. İleti `feat: phase-01` biçimindedir; numara iki hanelidir.
+- Push öncesi kullanıcı onayı al. Onaysız `main` üzerine push veya force push yapılmaz.
+- Faz bitmeden sonraki fazın işi aynı commit'e girmez.
+
+## Kabul
+
+- Diff'te sır ve ilgisiz faz dosyası yoktur.
+- Test sonucu commit notuna veya `docs/PROGRESS.md` dosyasına yazılır.
+- GitHub CLI veya uzak depo yoksa bu eksik kapatılmış sayılmaz; `docs/PROGRESS.md` nedeni yazar.

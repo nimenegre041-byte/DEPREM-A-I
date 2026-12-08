@@ -1,71 +1,27 @@
-# Komşu Ağı — Cursor Yol Haritası ve Rules Paketi
+# Deprem Ağı
 
-> **Ödev Bilgileri**
-> Ad Soyad: Mehmet Emin Ergen  Öğrenci No: ______________
-> Ders: ______________________  Öğretim Elemanı: ______________________
-> Ödev: Vize — Cursor IDE için yol haritası ve rules
+Aile içi durum ve çevrimdışı mesajlaşma için faz faz yol haritası. Uygulamada AI modeli veya AI API yok. Çalışma çevrimdışı önceliklidir. Teslim garantisi yok. Kesin enkaz tespiti yok. Resmi acil hizmetlerin yerine geçmez.
 
-Mahalle/site sakinlerinin yardımlaşma, duyuru, ilan ve etkinlik paylaşımı yaptığı bir **komşuluk sosyal ağı** için hazırlanmış; **Cursor IDE** ile geliştirmeye yönelik **Faz 0–12** yol haritası ve kural setidir (çekirdek 71 görev; Faz 10 backlog). Yanında çalışan bir Next.js 15 iskeleti vardır. `/acil` internet olmadan örnek sığınak ve “sinyal alınamıyor” uyarısını gösterir. Ürünün tamamı değildir.
+## Yol haritası
 
-## Kapsam ve Doğrulanabilirlik (önce bunu okuyun)
-Güvenlik iddiaları kanıtsız bırakılmamıştır:
+Dizin `ROADMAP.md` dosyasındadır. Her faz ayrı TODO dosyasıdır: `roadmap/faz-1.md` … `roadmap/faz-20.md`. Ajan yalnızca aktif fazı okur.
 
-| Tür | Ne var | Durum |
-|---|---|---|
-| Çalıştırılıp geçen | CSP, rate limit, acil durum sinyali/kart; `pnpm test` 20/20 | ✅ |
-| Ölçüldü | Public First Load JS **103 KB gz** (hedef ≤ 130 KB, `docs/PERF-BASELINE.md`) | ✅ |
-| Yazıldı, çalıştırılmadı | Veritabanı şeması + RLS + **40** pgTAP testi (`supabase/`) | 🧪 `supabase test db` |
-| Planlandı | MFA, auth, dosya yükleme, k6, ASVS madde tarama | 📋 ilgili görevde |
+Aktif faz: 1. Sonraki faza onay olmadan geçilmez.
 
-Her iddianın hangi dosya ve komutla doğrulanacağı: **`docs/VERIFICATION.md`**.
+Cursor'da Agent modunda şu komut kullanılır. Her fazda numarayı değiştir:
 
-## Öne Çıkanlar
-- **Güvenlik en üst öncelik:** tehdit modeli, RLS, nonce'lu CSP, hash'li davet kodları, append-only audit log, CI taramaları, her fazda 🔒 Güvenlik Kapısı.
-- **Token dostu:** küçük görevler, "Bağlam Paketi", `.cursorignore`, diff odaklı çıktı, devir promptu.
-- **Modern şablon:** Next.js 15, React 19, TypeScript strict, Tailwind, shadcn/ui, Supabase, Zod, next-intl, Vitest, Playwright.
-- **Ölçülebilir:** KPI, kabul kriterleri, "Bitti" tanımı, riskler, ADR'ler; performans bütçesi ölçülmüş baseline'a bağlı.
+`@roadmap/faz-1.md @AGENTS.md @TECH_STACK.md yalnızca bu fazı uygula; security, performance, ux ve frontend kurallarını oku, test et ve onayımı bekle.`
 
-## Paket İçeriği
+## Teknolojiler
 
-| Dosya | Amaç |
-|---|---|
-| `ROADMAP.md` | Faz 0–12 yol haritası (KPI, risk, DoD, akış şeması) |
-| `PROMPT.md` | Cursor'da kullanılan prompt seti ve tasarım yaklaşımı |
-| `AGENTS.md` | Tüm AI araçları için kısa proje özeti |
-| `.cursor/rules/*.mdc` | 8 Cursor kural dosyası |
-| `.cursorignore` | AI bağlamından hariç tutulacak dosyalar |
-| `docs/ARCHITECTURE.md` | Katmanlar, veri modeli, indeksler, SLO, rate limit katmanı |
-| `docs/DECISIONS.md` | 10 mimari karar kaydı (ADR) |
-| `docs/THREAT-MODEL.md` | STRIDE tehdit modeli (15 tehdit) |
-| `docs/ASVS-L2-MAPPING.md` | ASVS 5.0 — 17 bölüm eşlemesi |
-| `docs/SECURITY-CHECKLIST.md` | OWASP Top 10 + CSP + ASVS yayın öncesi liste |
-| `docs/VERIFICATION.md` | İddia → kanıt tablosu ve bilinen sınırlar |
-| `docs/PERF-BASELINE.md` | Public JS baseline: 103 KB gz |
-| `docs/snippets/` | CSP referans parçaları (kanonik kod: `lib/security/`) |
-| `app/`, `lib/`, `middleware.ts` | Next.js 15 iskeleti: env Zod, nonce CSP, güvenlik başlıkları |
-| `messages/tr.json` | i18n (Türkçe) |
-| `supabase/migrations/` | Referans şema + RLS + audit + rate limit + davet kodları |
-| `supabase/tests/` | pgTAP RLS/güvenlik testleri (40 iddia) |
-| `SECURITY.md` | Açık bildirimi ve olay müdahale planı |
-| `.github/` | `ci.yml` + `security.yml` (action'lar SHA sabitli), Dependabot |
+Sürümler ve durumları `TECH_STACK.md` ile `versions.lock.json` içindedir. İkisi aynı kilitli sürümleri taşır.
 
-## Fazlar
-0 Kurulum (+i18n, baseline) · 1 **Güvenlik çekirdeği** · 2 İçerik ve etkileşim · 3 Yardımlaşma/ilan/etkinlik · 4 Mesajlaşma ve moderasyon · 5 UI/UX cilası · 6 Performans · 7 Bildirim/arama/PWA · 8 Test ve güvenlik doğrulama · 9 Yayın ve bakım
+## Dört ilke
 
-## Kullanım
-1. Yeni proje klasörüne bu dosyaları kopyalayın.
-2. Cursor'da klasörü açın; `.cursor/rules` otomatik yüklenir.
-3. `PROMPT.md` içindeki **Master Prompt** ile sohbeti başlatın.
-4. `ROADMAP.md` görevlerini **sırayla, tek tek** verin; her görevde "Bağlam Paketi"ndeki dosyaları ekleyin.
-5. Çalıştırmak: Node 22+, `pnpm install`, `.env.example` → `.env.local`, `pnpm dev`. `pnpm lint && pnpm typecheck && pnpm test`.
-6. GitHub Action'ları SHA'ya sabittir (Görev 1.10). pgTAP henüz bu makinede koşturulmadı.
+Öncelik sırası: (i) Güvenlik, (ii) Performans ve hız, (iii) Kullanıcı Deneyimi (UX), (iv) Front-End Tasarım Kalitesi. Ayrıntı `.cursor/rules/` altındadır. Her faz dosyası bu dört ilkeyi o faza özel TODO olarak tekrarlar.
 
-## Kriter Eşleşmesi
+## GitHub
 
-| Kriter | Karşılığı |
-|---|---|
-| Güvenlik | `01-security.mdc`, `06-security-review.mdc`, `07-database-rls.mdc`, `THREAT-MODEL.md`, `ASVS-L2-MAPPING.md`, Faz 1 + 8, her fazda güvenlik kapısı, CI, referans şema + testler |
-| Hız/Performans | `02-performance.mdc`, `ARCHITECTURE.md` (indeksler, SLO), Faz 6, baseline'a bağlı bütçe, k6 |
-| UI/UX | `03-ui-ux.mdc`, UI ve i18n ilk günden, 4 durum, WCAG AA, düşük sürtünmeli katılım (iki mod, MFA yalnızca moderatörde zorunlu) |
-| Token dostu yol haritası | `04-token-friendly.mdc`, "Bağlam Paketi", `.cursorignore`, `PROMPT.md` devir promptu |
-| Modern şablon | `05-modern-stack.mdc`, Next.js 15 + TS + Tailwind + shadcn/ui, `DECISIONS.md` |
+Akış `.cursor/rules/github.mdc` içindedir. Her faz ayrı commit alır. Push öncesi onay gerekir. Bu makinede Git 2.56.1.windows.2 kurulu ve PATH dışındadır. GitHub CLI ve uzak depo bu oturumda yok; faz 1 bu madde kapanmadan tamamlanmış sayılmaz.
+
+iOS derlemesi için macOS ve Xcode gerekir. İnternetsiz mesajın ulaşması, yakındaki bir cihazın veya sonraki bir bağlantının varlığına bağlıdır.

@@ -1,0 +1,15 @@
+{
+  "phase": 1,
+  "measured": false,
+  "reason": "Faz 1'de çalışan uygulama yok. Açılış, p95, RAM ve pil ölçümü faz 5'ten sonra yapılır. Aşağıdaki sayılar hedef bütçedir, ölçüm sonucu değildir.",
+  "startup_sos_p95_ms": 800,
+  "local_read_p95_ms": 50,
+  "ui_isolate_max_ms": 8,
+  "outbound_queue_max": 128,
+  "inbound_queue_max": 256,
+  "idle_scan_seconds": 30,
+  "active_scan_seconds": 2,
+  "idle_scans_per_minute_max": 5,
+  "ram_ceiling_mb": 180,
+  "background_battery_percent_per_hour": 2
+}

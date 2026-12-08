@@ -1,0 +1,9 @@
+---
+description: "Deprem Ağı project"
+alwaysApply: true
+---
+# project
+
+Uygulamada AI modeli veya API yok. Offline-first çalış. Teslim garantisi verme; kesin enkaz tespiti yapma.
+
+Öncelik sırası: (i) Güvenlik, (ii) Performans ve hız, (iii) Kullanıcı Deneyimi (UX), (iv) Front-End Tasarım Kalitesi. Ayrıntı `.cursor/rules/security.mdc`, `performance.mdc`, `ux.mdc` ve `frontend.mdc` dosyalarındadır. Aktif faz bu dört dosyayı okur.
